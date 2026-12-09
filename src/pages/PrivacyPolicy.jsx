@@ -60,6 +60,31 @@ const PrivacyPolicy = ({ goBack }) => {
             content: "O Instituto Natuclinic não comercializa seus dados pessoais. Podemos compartilhar informações com prestadores de serviços de tecnologia que nos auxiliam na operação do site e gestão de atendimentos (como plataformas de CRM, hospedagem e comunicação), sempre sob rigorosos contratos de confidencialidade e em conformidade com a LGPD."
         },
         {
+            id: "atendimento-whatsapp",
+            title: "Atendimento pelo WhatsApp",
+            content: "Quando você conversa com a Natuclinic pelo WhatsApp, usamos a plataforma WhatsApp Business, da Meta. As mensagens, fotos, áudios e arquivos que você nos envia, junto com seu nome de perfil e número de telefone, ficam guardados no nosso sistema interno de atendimento (CRM). Usamos essas informações apenas para responder suas dúvidas, enviar orçamentos, agendar e acompanhar seu atendimento. As mensagens passam pelos servidores da Meta, conforme os termos do próprio WhatsApp."
+        },
+        {
+            id: "assistente-virtual",
+            title: "Assistente virtual com inteligência artificial",
+            content: "Parte das respostas no WhatsApp pode ser feita por uma assistente virtual com inteligência artificial, que tira dúvidas iniciais sobre nossos serviços e ajuda a encaminhar o agendamento. Para gerar as respostas, o texto da conversa é processado por um provedor de inteligência artificial contratado (Google Gemini), apenas para essa finalidade. A assistente não faz diagnóstico nem decide tratamentos: isso é sempre feito pela nossa equipe. A qualquer momento você pode pedir para falar com uma pessoa da equipe, e o atendimento passa para um humano."
+        },
+        {
+            id: "mensagens-whatsapp",
+            title: "Mensagens que enviamos e como parar de recebê-las",
+            content: "Depois que você entra em contato, podemos enviar mensagens sobre o seu atendimento, lembretes e, com a sua autorização, novidades e condições especiais. Para deixar de receber mensagens automáticas e de campanhas, toque no botão \"Parar de receber mensagens\" ou responda \"PARAR\". Seu pedido é registrado na hora, e nossa equipe continua disponível caso você mesmo nos chame."
+        },
+        {
+            id: "anuncios-meta",
+            title: "Anúncios no Facebook e Instagram",
+            content: "Se você chegou até nós por um anúncio no Facebook ou no Instagram, informamos à Meta que o contato aconteceu e, quando houver, o valor do serviço contratado, para medir o resultado das nossas campanhas. Nesse envio, telefone e e-mail seguem criptografados (em formato hash). Nunca enviamos à Meta o conteúdo das conversas nem informações sobre sua saúde ou sobre o procedimento realizado."
+        },
+        {
+            id: "exclusao-de-dados",
+            title: "Como solicitar a exclusão dos seus dados",
+            content: "Você pode pedir a exclusão dos seus dados pessoais, inclusive das conversas de WhatsApp guardadas no nosso sistema, de duas formas: (1) enviando a mensagem \"Quero excluir meus dados\" pelo WhatsApp (61) 98258-2150, a partir do mesmo número usado nas conversas; ou (2) enviando um e-mail para contato@natuclinic.com.br com seu nome completo e o número de telefone usado no contato. Confirmamos o pedido e concluímos a exclusão em até 15 dias. Ficam guardados apenas os registros que a lei nos obriga a manter, como o prontuário de quem realizou atendimento clínico, que deve ser mantido por no mínimo 20 anos (Lei nº 13.787/2018). As mensagens que já estão no seu próprio aparelho não são afetadas, e você pode apagá-las direto no WhatsApp."
+        },
+        {
             title: "Prazo de Retenção",
             content: "Seus dados pessoais são armazenados pelo tempo necessário para cumprir as finalidades descritas nesta política ou enquanto houver obrigação legal que exija sua manutenção. Após esse prazo, os dados são eliminados de forma segura ou anonimizados. Você pode solicitar a exclusão antecipada dos seus dados a qualquer momento, ressalvadas as hipóteses legais de retenção."
         },
@@ -106,7 +131,7 @@ const PrivacyPolicy = ({ goBack }) => {
                         <span className="font-bold">Privacidade</span>
                     </h1>
                     <p className="mt-8 text-natu-brown/40 font-sans text-xs uppercase tracking-[0.2em] font-bold">
-                        Última atualização: Setembro de 2026
+                        Última atualização: Dezembro de 2026
                     </p>
                 </div>
             </div>
@@ -116,7 +141,7 @@ const PrivacyPolicy = ({ goBack }) => {
                 <div className="desktop-container">
                     <div className="max-w-3xl mx-auto space-y-20">
                         {sections.map((section, index) => (
-                            <section key={index} className="policy-section">
+                            <section key={index} id={section.id} className="policy-section scroll-mt-32">
                                 <h2 className="text-2xl font-sans font-bold tracking-tight text-natu-brown mb-6 flex items-center gap-4">
                                     {section.title}
                                 </h2>
